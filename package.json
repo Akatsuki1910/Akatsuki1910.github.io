@@ -23,7 +23,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.6.9",
     "@types/three": "^0.186.0",
-    "sass-embedded": "^1.108.2"
+    "sass-embedded": "^1.109.0"
   },
   "engines": {
     "npm": "please use pnpm",
